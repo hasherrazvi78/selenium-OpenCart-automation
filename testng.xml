@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OpenCart Advanced Suite" parallel="tests" thread-count="2">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.mycompany.opencart.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Chrome Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.mycompany.opencart.tests.LoginTest"/>
+            <class name="com.mycompany.opencart.tests.InvalidLoginTest"/>
+            <class name="com.mycompany.opencart.tests.GenAIDrivenTest"/>
+            <class name="com.mycompany.opencart.tests.FullE2ECheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>

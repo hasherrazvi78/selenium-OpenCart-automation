@@ -1,0 +1,12 @@
+# The base URL of the website under test
+base.url=https://naveenautomationlabs.com/opencart/
+browser=chrome
+
+# Replace with your actual OpenCart demo account credentials
+default.username=your-email@example.com
+default.password=your-password
+
+# GenAI configuration
+genai.provider=openai     # or gemini
+genai.api.key=your API Key
+genai.api.url=
