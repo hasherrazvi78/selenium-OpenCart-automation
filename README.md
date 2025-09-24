@@ -1,12 +1,5 @@
 # OpenCart Advanced Test Automation Framework
 
-\<p align="center"\>
-\<img src="[https://img.shields.io/badge/Language-Java-orange.svg](https://www.google.com/search?q=https://img.shields.io/badge/Language-Java-orange.svg)" alt="Language"\>
-\<img src="[https://img.shields.io/badge/Framework-Selenium-green.svg](https://www.google.com/search?q=https://img.shields.io/badge/Framework-Selenium-green.svg)" alt="Framework"\>
-\<img src="[https://img.shields.io/badge/Test%20Runner-TestNG-yellow.svg](https://www.google.com/search?q=https://img.shields.io/badge/Test%2520Runner-TestNG-yellow.svg)" alt="Test Runner"\>
-\<img src="[https://img.shields.io/badge/Build-Maven-blue.svg](https://www.google.com/search?q=https://img.shields.io/badge/Build-Maven-blue.svg)" alt="Build Tool"\>
-\<img src="[https://img.shields.io/badge/Reporting-Allure-red.svg](https://www.google.com/search?q=https://img.shields.io/badge/Reporting-Allure-red.svg)" alt="Reporting"\>
-\</p\>
 
 > A comprehensive, end-to-end test automation framework built to test the [OpenCart demo e-commerce website](https://naveenautomationlabs.com/opencart/). It is designed using industry-standard practices and tools to be robust, maintainable, and scalable.
 
